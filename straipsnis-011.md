@@ -1,0 +1,3 @@
+## 11 straipsnis. · Diskriminuojamo asmens teisės
+
+Asmuo, manantis, kad jam buvo taikomi šiame Įstatyme nurodyti diskriminuojantys veiksmai, arba tapęs priekabiavimo objektu, turi teisę kreiptis į lygių galimybių kontrolierių.

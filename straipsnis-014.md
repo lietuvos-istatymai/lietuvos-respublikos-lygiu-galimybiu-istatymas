@@ -1,0 +1,3 @@
+## 14 straipsnis. · Įstatymo įsigaliojimas
+
+Šis Įstatymas įsigalioja 2005 m. sausio 1 d.
