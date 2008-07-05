@@ -1,0 +1,5 @@
+## 15 straipsnis. · Skundų priėmimas, tyrimas, sprendimai
+
+1. Skundai dėl lygių galimybių pažeidimo teikiami lygių galimybių kontrolieriui.
+
+2. Skundai dėl lygių galimybių pažeidimo tiriami ir sprendimai dėl jų priimami Lietuvos Respublikos moterų ir vyrų lygių galimybių įstatymo nustatyta tvarka.

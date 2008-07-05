@@ -1,3 +1,3 @@
-## 14 straipsnis. · Įstatymo įsigaliojimas
+## 14 straipsnis. · Įstatymo vykdymo priežiūra
 
-Šis Įstatymas įsigalioja 2005 m. sausio 1 d.
+Kaip vykdomas šis įstatymas, prižiūri lygių galimybių kontrolierius Lietuvos Respublikos moterų ir vyrų lygių galimybių įstatymo nustatyta tvarka.

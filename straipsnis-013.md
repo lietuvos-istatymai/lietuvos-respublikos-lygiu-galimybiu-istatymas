@@ -1,5 +1,3 @@
-## 13 straipsnis. · Skundų priėmimas, tyrimas, sprendimai
+## 13 straipsnis. · Žalos atlyginimas
 
-1. Skundai dėl Lygių galimybių įstatymo pažeidimo teikiami lygių galimybių kontrolieriui.
-
-2. Skundai dėl lygių teisių pažeidimo tiriami ir sprendimai dėl jų priimami Moterų ir vyrų lygių galimybių įstatymo nustatyta tvarka.
+Asmuo, patyręs diskriminaciją lyties, rasės, tautybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu, turi teisę reikalauti iš kaltų asmenų atlyginti turtinę ir neturtinę žalą įstatymų nustatyta tvarka.

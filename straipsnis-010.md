@@ -1,3 +1,3 @@
-## 10 straipsnis. · Diskriminuojantys skelbimai
+## 10 straipsnis. · Lygių galimybių pažeidimas
 
-Skelbimuose priimti į darbą, valstybės tarnybą arba mokytis draudžiama nurodyti reikalavimus, suteikiančius pirmenybę tam tikro amžiaus, tam tikros lytinės orientacijos asmenims, sveikiems asmenims, tam tikros rasės ar etninės priklausomybės asmenims, asmenims, išpažįstantiems tam tikrą religiją, tam tikrų įsitikinimų asmenis.
+Lygių galimybių pažeidimu laikomas šiame įstatyme nustatytų pareigų nevykdymas ar netinkamas jų vykdymas ir draudimų nesilaikymas.
