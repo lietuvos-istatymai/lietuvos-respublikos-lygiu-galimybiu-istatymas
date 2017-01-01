@@ -10,7 +10,7 @@
 
 5. Priekabiavimas – nepageidaujamas elgesys, kai lyties, rasės, tautybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu siekiama įžeisti arba įžeidžiamas asmens orumas ir siekiama sukurti arba sukuriama bauginanti, priešiška, žeminanti ar įžeidžianti aplinka.
 
-6. Socialinė padėtis – fizinio asmens įgytas išsilavinimas, kvalifikacija ar mokymasis ir studijos mokslo ir studijų sistemai priklausančiose įstaigose, turima nuosavybė, gaunamos pajamos, teisės aktuose nustatytos valstybės paramos poreikis ir (arba) kiti su asmens finansine (ekonomine) padėtimi susiję veiksniai.
+6. Socialinė padėtis – fizinio asmens įgytas išsilavinimas, kvalifikacija ar mokymasis ir studijos mokslo ir studijų institucijose, turima nuosavybė, gaunamos pajamos, teisės aktuose nustatytos valstybės paramos poreikis ir (arba) kiti su asmens finansine (ekonomine) padėtimi susiję veiksniai.
 
 7. Tiesioginė diskriminacija – elgesys su asmeniu, kai lyties, rasės, tautybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu jam taikomos mažiau palankios sąlygos, negu panašiomis aplinkybėmis yra, buvo ar būtų taikomos kitam asmeniui, išskyrus:
 
@@ -22,7 +22,7 @@
 
 4) įstatymų nustatytas dėl pilietybės taikomas skirtingas teises;
 
-5) įstatymų nustatytas specialias priemones sveikatos apsaugos, darbo saugos, užimtumo, darbo rinkos srityje, siekiant sukurti ir taikyti integraciją į darbo aplinką garantuojančias ir skatinančias sąlygas bei galimybes;
+5) įstatymų nustatytas specialias priemones sveikatos apsaugos, darbuotojų saugos, užimtumo, darbo rinkos srityje, siekiant sukurti ir taikyti integraciją į darbo aplinką garantuojančias ir skatinančias sąlygas bei galimybes;
 
 6) įstatymų nustatytas specialias laikinąsias priemones, taikomas siekiant užtikrinti lygybę ir užkirsti kelią lygių galimybių pažeidimui lyties, rasės, tautybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu;
 

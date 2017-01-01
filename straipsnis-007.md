@@ -2,15 +2,15 @@
 
 Įgyvendindamas lygias galimybes, darbdavys, neatsižvelgdamas į lytį, rasę, tautybę, kalbą, kilmę, socialinę padėtį, tikėjimą, įsitikinimus ar pažiūras, amžių, lytinę orientaciją, negalią, etninę priklausomybę, religiją, privalo:
 
-1) priimdamas į darbą, į valstybės tarnybą, taikyti vienodus atrankos kriterijus ir sąlygas, išskyrus šio įstatymo 2 straipsnio 7 dalyje nustatytus atvejus;
+1) priimdamas į darbą, į valstybės tarnybą, taikyti vienodus atrankos kriterijus ir sąlygas, išskyrus šio įstatymo 2 straipsnio 7 dalies 7 punkte nustatytą atvejį;
 
-2) sudaryti vienodas darbo, valstybės tarnybos sąlygas, galimybes kelti kvalifikaciją, siekti profesinio mokymo, persikvalifikuoti, įgyti praktinę darbo patirtį, taip pat teikti vienodas lengvatas;
+2) sudaryti vienodas darbo, valstybės tarnybos sąlygas, galimybes kelti kvalifikaciją, siekti profesinio mokymo, persikvalifikuoti, įgyti praktinio darbo patirties, taip pat teikti vienodas lengvatas;
 
 3) naudoti vienodus darbo ir valstybės tarnautojų tarnybinės veiklos vertinimo kriterijus;
 
 4) naudoti vienodus atleidimo iš darbo ir iš valstybės tarnybos kriterijus;
 
-5) už tokį patį ir vienodos vertės darbą mokėti vienodą darbo užmokestį;
+5) už tokį patį ar vienodos vertės darbą mokėti vienodą darbo užmokestį;
 
 6) imtis priemonių, kad darbuotojas ar valstybės tarnautojas darbo vietoje nepatirtų priekabiavimo ir nebūtų duodami nurodymai diskriminuoti;
 

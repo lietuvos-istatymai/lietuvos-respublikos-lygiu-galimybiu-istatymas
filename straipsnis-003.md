@@ -4,7 +4,7 @@
 
 1) šeimos ir privataus gyvenimo srityse;
 
-2) religinių bendruomenių, bendrijų ir centrų, jų tos pačios religijos tikslams įgyvendinti įsteigtų juridinių asmenų (toliau – religinės bendruomenės ir bendrijos), jų arba jų narių įsteigtų organizacijų, kurių steigimo ar juos atitinkančiuose dokumentuose nurodyta, kad jų etosas remiasi religija ar tikėjimu, darbuotojams ar personalui, taip pat tradicinių religinių bendruomenių ir bendrijų tikybos mokytojams keliamiems reikalavimams, jei dėl jų veiklos pobūdžio arba dėl aplinkybių, kuriomis ji vykdoma, reikalavimai dėl asmens išpažintinos religijos, tikėjimo ar įsitikinimų atsižvelgiant į minėtų organizacijų etosą yra įprastas, teisėtas ir pateisinamas reikalavimas;
+2) religinių bendruomenių, bendrijų ir centrų, jų tos pačios religijos tikslams įgyvendinti įsteigtų juridinių asmenų (toliau – religinės bendruomenės ir bendrijos), jų arba jų narių įsteigtų organizacijų, kurių steigimo ar juos atitinkančiuose dokumentuose nurodyta, kad jų etosas remiasi religija ar tikėjimu, darbuotojams ar personalui, taip pat tradicinių religinių bendruomenių ir bendrijų tikybos mokytojams keliamiems reikalavimams, jeigu dėl jų veiklos pobūdžio arba dėl aplinkybių, kuriomis ji vykdoma, reikalavimai dėl asmens išpažintinos religijos, tikėjimo ar įsitikinimų atsižvelgiant į minėtų organizacijų etosą yra įprastas, teisėtas ir pateisinamas reikalavimas;
 
 3) religinėms bendruomenėms ir bendrijoms, jų arba jų narių įsteigtoms organizacijoms, kurių steigimo ar juos atitinkančiuose dokumentuose nustatyta, kad jų etosas remiasi religija ar tikėjimu, teikiant gaminius, prekes ir paslaugas religiniais arba tikėjimo tikslais;
 
@@ -16,4 +16,4 @@
 
 7) lyties, rasės, tautybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu asmenis vienijančioms organizacijoms sprendžiant narystės ir darbo šiose organizacijose klausimus, kai dėl organizacijos vienijimosi pagrindo tai yra įprasta, teisėta ir pateisinama;
 
-8) švietimo ir ugdymo srityse, jei šio įstatymo nuostatų taikymas nesuderinamas su valstybinių ar privačių ikimokyklinio ugdymo įstaigų, bendrojo lavinimo mokyklų ar kitų švietimo įstaigų, kurių steigimo ar juos atitinkančiuose dokumentuose nustatyta, kad jų etosas remiasi religija ar tikėjimu, bendruomenių siekiu ugdyti vaikus religinės bendruomenės ar bendrijos vertybes palaikančioje aplinkoje.
+8) švietimo ir ugdymo srityse, jeigu šio įstatymo nuostatų taikymas nesuderinamas su valstybinių ar privačių ikimokyklinio ugdymo įstaigų, bendrojo ugdymo mokyklų ar kitų švietimo įstaigų, kurių steigimo ar juos atitinkančiuose dokumentuose nustatyta, kad jų etosas remiasi religija ar tikėjimu, bendruomenių siekiu ugdyti vaikus religinės bendruomenės ar bendrijos vertybes palaikančioje aplinkoje.
