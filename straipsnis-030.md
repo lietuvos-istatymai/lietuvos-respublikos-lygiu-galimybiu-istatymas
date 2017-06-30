@@ -4,6 +4,6 @@
 
 2. Lygių galimybių kontrolieriaus prašoma informacija, jeigu nenurodytas konkretus terminas, turi būti pateikta ne vėliau kaip per 10 darbo dienų nuo prašymo pateikti informaciją gavimo dienos.
 
-3. Lygių galimybių kontrolieriaus sprendimą privalo nagrinėti asmenys, kuriems sprendimas adresuojamas, ir apie nagrinėjimo rezultatus bei sprendimo vykdymą informuoti lygių galimybių kontrolierių.
+3. Lygių galimybių kontrolieriaus sprendimą privalo nagrinėti asmenys, kuriems sprendimas adresuojamas, ir apie nagrinėjimo rezultatus bei sprendimo vykdymą informuoti lygių galimybių kontrolierių. Informacija lygių galimybių kontrolieriui pateikiama nedelsiant priėmus sprendimus dėl priemonių, kurių bus imamasi, atsižvelgiant į lygių galimybių kontrolieriaus sprendimą, bet ne vėliau kaip per 30 dienų nuo sprendimo gavimo dienos.
 
 4. Asmenys, nevykdantys lygių galimybių kontrolieriaus reikalavimų, atsako įstatymų nustatyta tvarka.
