@@ -10,7 +10,7 @@
 
 4) spręsdamas jo kompetencijai priskirtus klausimus, priima įsakymus ir kontroliuoja, kaip jie vykdomi, pasirašo įgaliojimus, kitus vidaus administravimo dokumentus;
 
-5) tvirtina Lygių galimybių kontrolieriaus tarnybos administracijos padalinių nuostatus ir valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, pareigybių aprašymus;
+5) tvirtina Lygių galimybių kontrolieriaus tarnybos administracijos padalinių, Komisijos nuostatus ir valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, pareigybių aprašymus;
 
 6) tvirtina Lygių galimybių kontrolieriaus tarnybos valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, pareigybių sąrašus neviršydamas Lygių galimybių kontrolieriaus tarnybai nustatyto didžiausio leidžiamo valstybės tarnautojų ir darbuotojų, dirbančių pagal darbo sutartis ir gaunančių darbo užmokestį iš valstybės biudžeto ir valstybės pinigų fondų, pareigybių skaičiaus;
 
@@ -24,4 +24,4 @@
 
 11) atlieka kitas įstatymų ir kitų teisės aktų jam pavestas funkcijas.
 
-2. Kai lygių galimybių kontrolierius atostogauja, yra išvykęs į komandiruotę už Lietuvos Respublikos ribų ilgiau kaip vienai dienai arba yra laikinai nedarbingas ir dėl to laikinai negali eiti savo pareigų, tuo laiku jį pavaduoja vaiko teisių apsaugos kontrolierius, o kai jis negali pavaduoti, – Seimo kontrolierius.
+2. Kai lygių galimybių kontrolierius atostogauja, yra išvykęs į komandiruotę už Lietuvos Respublikos ribų ilgiau kaip vienai dienai arba yra laikinai nedarbingas ir dėl to laikinai negali eiti savo pareigų, tuo laiku Seimo valdybos sprendimu jį pavaduoja vaiko teisių apsaugos kontrolierius, o kai jis negali pavaduoti, – Seimo kontrolierius.

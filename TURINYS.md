@@ -20,6 +20,7 @@
 - [IV SKYRIUS · ĮSTATYMO VYKDYMO PRIEŽIŪRA](kita/IV-SKYRIUS.md)
 - [14 straipsnis. · Įstatymo vykdymo priežiūra](straipsnis-014.md)
 - [15 straipsnis. · Lygių galimybių kontrolieriaus tarnyba](straipsnis-015.md)
+- [151 straipsnis. · Jungtinių Tautų neįgaliųjų teisių konvencijos įgyvendinimo stebėsena](straipsnis-015-1.md)
 - [16 straipsnis. · Lygių galimybių kontrolierius](straipsnis-016.md)
 - [17 straipsnis. · Lygių galimybių kontrolieriaus kompetencija](straipsnis-017.md)
 - [18 straipsnis. · Lygių galimybių kontrolieriaus skyrimo ir atleidimo tvarka](straipsnis-018.md)
