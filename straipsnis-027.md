@@ -1,6 +1,6 @@
 ## 27 straipsnis. · Atsisakymas nagrinėti skundą
 
-1. Lygių galimybių kontrolierius ne vėliau kaip per 10 darbo dienų nuo skundo gavimo dienos priima sprendimą atsisakyti nagrinėti skundą, apie tai informuodamas pareiškėją, jeigu:
+1. Lygių galimybių kontrolierius ne vėliau kaip per 10 darbo dienų nuo skundo gavimo dienos priima sprendimą atsisakyti nagrinėti skundą, apie tai informuodamas pareiškėją šio įstatymo 29 straipsnio 5 dalyje nustatyta tvarka, jeigu:
 
 1) neįmanoma pradėti tyrimo dėl duomenų trūkumo arba jeigu skundo tekstas neįskaitomas, o pareiškėjas lygių galimybių kontrolieriaus prašymu per nustatytą terminą jų nepateikia ar nepatikslina;
 
@@ -14,7 +14,7 @@
 
 6) pakartotinai pateiktas skundas tuo pačiu klausimu jau buvo išnagrinėtas Lygių galimybių kontrolieriaus tarnyboje, išskyrus atvejus, kai nurodoma naujų aplinkybių ar pateikiama naujų faktų.
 
-2. Atsisakant nagrinėti skundą, turi būti nurodyti atsisakymo jį nagrinėti pagrindai. Tais atvejais, kai skundas nepriklauso lygių galimybių kontrolieriaus kompetencijai, ne vėliau kaip per 5 darbo dienas skundas turi būti perduotas viešojo administravimo subjektui, turinčiam reikiamus įgaliojimus nagrinėti skundą, ir apie tai pranešama pareiškėjui.
+2. Atsisakant nagrinėti skundą, turi būti nurodyti atsisakymo jį nagrinėti pagrindai. Tais atvejais, kai skundas nepriklauso lygių galimybių kontrolieriaus kompetencijai, ne vėliau kaip per 5 darbo dienas skundas turi būti per E. pristatymo sistemą perduotas viešojo administravimo subjektui, turinčiam reikiamus įgaliojimus nagrinėti skundą, ir apie tai šio įstatymo 29 straipsnio 5 dalyje nustatyta tvarka pranešama pareiškėjui.
 
 3. Ištyrus skundą, pakartotinai pateiktas skundas nenagrinėjamas, išskyrus atvejus, kai nurodomos naujos aplinkybės ar pateikiami nauji faktai.
 
