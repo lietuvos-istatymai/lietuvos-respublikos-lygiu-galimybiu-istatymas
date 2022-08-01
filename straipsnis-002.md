@@ -16,7 +16,7 @@
 
 71. Seksualinis priekabiavimas – ši sąvoka suprantama taip, kaip ji apibrėžta Lietuvos Respublikos moterų ir vyrų lygių galimybių įstatyme.
 
-8. Socialinė padėtis – fizinio asmens įgytas išsilavinimas, kvalifikacija ar mokymasis ir studijos mokslo ir studijų institucijose, turima nuosavybė, gaunamos pajamos, teisės aktuose nustatytos valstybės paramos poreikis ir (arba) kiti su asmens finansine (ekonomine) padėtimi susiję veiksniai.
+8. Socialinė padėtis – asmens padėtis, kurią lemia jo šeiminė padėtis, įgytas išsilavinimas, kvalifikacija ar mokymasis ir studijos mokslo ir studijų institucijose, turima nuosavybė, gaunamos pajamos, teisės aktuose nustatytos valstybės paramos poreikis ir (arba) kiti su asmens turtine padėtimi susiję veiksniai.
 
 9. Tiesioginė diskriminacija – elgesys su asmeniu, kai lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu jam taikomos mažiau palankios sąlygos, negu panašiomis aplinkybėmis yra, buvo ar būtų taikomos kitam asmeniui, išskyrus:
 
@@ -36,6 +36,10 @@
 
 8) kai ribojimų, specialių reikalavimų arba tam tikrų sąlygų dėl asmens socialinės padėties teisinį reguliavimą pateisina teisėtas tikslas, o šio tikslo siekiama tinkamomis ir būtinomis priemonėmis;
 
-9) atskirų sporto varžybų neįgaliesiems rengimą.
+9) atskirų sporto varžybų neįgaliesiems rengimą;
+
+10) lengvatų teikimą amžiaus, negalios bei socialinės padėties pagrindu, kai tai pateisina teisėtas tikslas, o šio tikslo siekiama tinkamomis ir būtinomis priemonėmis.
 
 10. Nurodymas diskriminuoti asmenį lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu laikomas diskriminacija, apibrėžtas šio straipsnio 5 ir 9 dalyse.
+
+11. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos ar vartojamos Lietuvos Respublikos darbo kodekse.
