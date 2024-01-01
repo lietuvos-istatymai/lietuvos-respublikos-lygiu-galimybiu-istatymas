@@ -2,7 +2,7 @@
 
 1. Baigus tirti skundą, surašomas sprendimas, kuriame nurodoma tyrimo metu nustatytos aplinkybės, esantys įrodymai ir veiksmų (neveikimo), administracinio akto arba sprendimo teisinis įvertinimas. Sprendimą pasirašo lygių galimybių kontrolierius.
 
-2. Tyrimo metu ar jį atlikęs, lygių galimybių kontrolierius priima vieną iš šių sprendimų:
+2. Tyrimo metu ar jį atlikęs, lygių galimybių kontrolierius priima vieną arba kelis iš šių sprendimų:
 
 1) perduoti tyrimo medžiagą ikiteisminio tyrimo įstaigai ar prokurorui, jeigu nustatomi galimi nusikalstamos veikos požymiai;
 
@@ -18,7 +18,9 @@
 
 7) įpareigoti reklamos veiklos subjektus nutraukti neleidžiamą reklamą ir nustatyti šio įpareigojimo įvykdymo terminus ir sąlygas;
 
-8) su pareiškimu kreiptis į administracinį teismą prašant ištirti, ar norminis administracinis aktas (ar jo dalis), religinės bendruomenės ir bendrijos, politinės partijos, politinės organizacijos arba asociacijos priimtas bendro pobūdžio aktas atitinka šį įstatymą ar Lietuvos Respublikos moterų ir vyrų lygių galimybių įstatymą.
+8) su pareiškimu kreiptis į administracinį teismą prašant ištirti, ar norminis administracinis aktas (ar jo dalis), religinės bendruomenės ir bendrijos, politinės partijos, politinės organizacijos arba asociacijos priimtas bendro pobūdžio aktas atitinka šį įstatymą ar Lietuvos Respublikos moterų ir vyrų lygių galimybių įstatymą;
+
+9) siūlyti Vyriausiajai tarnybinės etikos komisijai atlikti tyrimą, ar valstybinėje tarnyboje dirbantis asmuo nepažeidė Viešųjų ir privačių interesų derinimo įstatymo.
 
 3. Tyrimo metu ar jį atlikęs, lygių galimybių kontrolierius gali nutraukti tyrimą, kai:
 

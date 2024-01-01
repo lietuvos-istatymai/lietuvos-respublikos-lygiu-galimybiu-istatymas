@@ -36,7 +36,7 @@
 
 8) kai ribojimų, specialių reikalavimų arba tam tikrų sąlygų dėl asmens socialinės padėties teisinį reguliavimą pateisina teisėtas tikslas, o šio tikslo siekiama tinkamomis ir būtinomis priemonėmis;
 
-9) atskirų sporto varžybų neįgaliesiems rengimą;
+9) atskirų sporto varžybų asmenims su negalia rengimą;
 
 10) lengvatų teikimą amžiaus, negalios bei socialinės padėties pagrindu, kai tai pateisina teisėtas tikslas, o šio tikslo siekiama tinkamomis ir būtinomis priemonėmis.
 
