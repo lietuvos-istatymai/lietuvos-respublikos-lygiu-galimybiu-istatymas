@@ -40,6 +40,10 @@
 
 10) lengvatų teikimą amžiaus, negalios bei socialinės padėties pagrindu, kai tai pateisina teisėtas tikslas, o šio tikslo siekiama tinkamomis ir būtinomis priemonėmis.
 
-10. Nurodymas diskriminuoti asmenį lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu laikomas diskriminacija, apibrėžtas šio straipsnio 5 ir 9 dalyse.
+10. Tinkamas sąlygų pritaikymas – aplinkybių pakeitimas ir (ar) kliūčių pašalinimas, kurio reikia konkrečiu atveju siekiant užtikrinti galimybę asmenims su negalia naudotis žmogaus teisėmis ir laisvėmis ir dėl kurio keičiantis aplinkybes ir (ar) šalinantis kliūtis subjektas nepatiria neproporcingos ar nepagrįstos naštos.
 
-11. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos ar vartojamos Lietuvos Respublikos darbo kodekse.
+11. Nurodymas diskriminuoti asmenį lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės padėties, tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos pagrindu laikomas diskriminacija, apibrėžtas šio straipsnio 5 ir 9 dalyse.
+
+12. Tinkamo sąlygų pritaikymo neužtikrinimas yra laikomas šio straipsnio 5 ir 9 dalyse apibrėžta diskriminacija negalios pagrindu.
+
+13. Kitos šiame įstatyme vartojamos sąvokos suprantamos taip, kaip jos apibrėžtos ar vartojamos Lietuvos Respublikos darbo kodekse.

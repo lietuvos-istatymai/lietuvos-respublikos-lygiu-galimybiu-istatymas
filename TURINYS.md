@@ -7,7 +7,7 @@
 - [3 straipsnis. · Įstatymo nuostatų netaikymo atvejai](straipsnis-003.md)
 - [4 straipsnis. · Įrodinėjimo pareiga](straipsnis-004.md)
 - [II SKYRIUS · LYGIŲ GALIMYBIŲ ĮGYVENDINIMAS](kita/II-SKYRIUS.md)
-- [5 straipsnis. · Valstybės ir savivaldybių institucijų ir įstaigų pareiga įgyvendinti lygias galimybes](straipsnis-005.md)
+- [5 straipsnis](straipsnis-005.md)
 - [6 straipsnis](straipsnis-006.md)
 - [7 straipsnis. · Darbdavio pareiga įgyvendinti lygias galimybes darbe, valstybės tarnyboje](straipsnis-007.md)
 - [8 straipsnis. · Lygių galimybių įgyvendinimas vartotojų teisių apsaugos srityje](straipsnis-008.md)

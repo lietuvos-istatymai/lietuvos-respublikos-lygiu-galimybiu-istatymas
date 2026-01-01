@@ -16,6 +16,6 @@
 
 7) imtis priemonių, kad darbuotojai, valstybės tarnautojai, pateikę skundą dėl diskriminacijos, dalyvaujantys byloje dėl diskriminacijos ar pranešę apie diskriminaciją, jų atstovai ar asmenys, liudijantys ir teikiantys paaiškinimus dėl diskriminacijos, nebūtų persekiojami ir būtų apsaugoti nuo priešiško elgesio ar neigiamų padarinių;
 
-8) imtis tinkamų priemonių, kad asmenims su negalia būtų sudarytos sąlygos gauti darbą, dirbti, siekti karjeros arba mokytis, įskaitant tinkamų darbo sąlygų sudarymą, jeigu dėl tokių priemonių nebus neproporcingai apsunkinamos darbdavio pareigos;
+8) imtis tinkamų priemonių, kad asmenims su negalia būtų užtikrintas tinkamas sąlygų pritaikymas, kurio reikia konkrečiu atveju asmenims su negalia siekiant gauti darbą, dirbti, siekti karjeros arba mokytis;
 
 9) imtis priemonių, kad darbuotojas ar valstybės tarnautojas darbo vietoje nebūtų diskriminuojamas dėl tėvystės atostogų, atostogų vaikui prižiūrėti, nemokamų atostogų, skirtų sergančiam šeimos nariui ar kartu su darbuotoju ar valstybės tarnautoju gyvenančiam asmeniui slaugyti (prižiūrėti), suteikimo ir lankstaus darbo grafiko nustatymo.

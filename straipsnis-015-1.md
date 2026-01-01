@@ -6,7 +6,7 @@
 
 3. Komisijos personalinę sudėtį tvirtina lygių galimybių kontrolierius. Komisija sudaroma 4 metų kadencijai. Tas pats asmuo Komisijos nariu gali būti ne daugiau kaip dvi kadencijas iš eilės.
 
-4. Komisijos narių darbas apmokamas Lietuvos Respublikos valstybės ir savivaldybių įstaigų darbuotojų ir komisijų narių darbo apmokėjimo įstatymo nustatyta tvarka.
+4. Komisijos narių darbas apmokamas Lietuvos Respublikos biudžetinių įstaigų darbuotojų darbo apmokėjimo ir komisijų narių atlygio už darbą įstatymo nustatyta tvarka.
 
 5. Komisijos nario įgaliojimai nutrūksta, kai pasibaigia jo kadencija, jis atsistatydina, jį atšaukia lygių galimybių kontrolierius jo kandidatūrą pasiūliusio subjekto teikimu arba jis miršta. Tokiais atvejais, kai Komisijos nario įgaliojimai nutrūksta nepasibaigus jo kadencijai, iki jos pabaigos siūloma nauja Komisijos nario kandidatūra, kuri tvirtinama šio įstatymo nustatyta tvarka.
 
