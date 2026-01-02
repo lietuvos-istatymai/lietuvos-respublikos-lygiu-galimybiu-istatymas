@@ -17,3 +17,5 @@
 3) imtis priemonių, kad asmenims su negalia būtų užtikrintas tinkamas sąlygų pritaikymas, kurio reikia konkrečiu atveju asmenims su negalia siekiant gauti administracines ir (ar) viešąsias paslaugas, kai šios dalies 1 ir 2 punktuose nurodytų sąlygų nepakanka.
 
 3. Valstybės institucijos priemones lygioms galimybėms užtikrinti numato strateginio planavimo dokumentuose. Savivaldybių institucijos priemones lygioms galimybėms užtikrinti numato savivaldybės strateginiame plėtros plane ir (ar) savivaldybės strateginiame veiklos plane.
+
+4. Lietuvos Respublikos Vyriausybės įgaliotos įstaigos įgyvendina lygių galimybių priemones pagal Vyriausybės nutarime nustatytą kompetenciją.
